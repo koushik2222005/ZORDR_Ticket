@@ -1,0 +1,5 @@
+[00:00:04.479] Server  LOG     ✓ Ready in 3s
+[00:00:08.269] Server  LOG     ○ Compiling / ...
+[00:00:12.011] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:13.518] Server  ERROR   ⨯ Error: @prisma/client did not initialize yet. Please run "prisma generate" and try to import it again.
+[00:00:15.141] Browser ERROR   Error loading tickets: {}
